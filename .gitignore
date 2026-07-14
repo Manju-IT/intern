@@ -1,0 +1,158 @@
+# ==============================================================================
+# OS / System Files
+# ==============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==============================================================================
+# IDEs and Editors
+# ==============================================================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# IntelliJ / PyCharm / WebStorm
+.idea/
+*.iml
+*.iws
+
+# Visual Studio / MS Build / Windows
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ntvs*
+*.njsproj
+*.sln
+
+# Other Editors
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# Python Backend (app/)
+# ==============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nosenv/
+.nosetests/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Virtual Environments
+app/env/
+app/venv/
+env/
+venv/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Poetry / Pipenv
+pipenv_temp_path/
+.poetry/
+
+# Environments / Secrets (DO NOT COMMIT SECRETS)
+app/.env
+.env
+.env.local
+.env.*.local
+*.env
+.env.development
+.env.production
+.env.test
+
+# SQLite / Database local files
+*.db
+*.sqlite3
+
+# ==============================================================================
+# Node Frontend (frontend/)
+# ==============================================================================
+# Dependencies
+node_modules/
+
+# Production / Build outputs
+frontend/dist/
+frontend/dist-ssr/
+dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Next.js / Nuxt.js / SvelteKit build output
+.next/
+.nuxt/
+.svelte-kit/
+
+# TypeScript / Cache / Tooling
+.tsconfig.tsbuildinfo
+.eslintcache
+.parcel-cache
+.cache/
+.turbo/

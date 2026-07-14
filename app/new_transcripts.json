@@ -1,0 +1,2938 @@
+[
+  {
+    "id": 4711,
+    "call_record_id": 4718,
+    "call_started_time": "2026-05-02T11:49:44.547521Z",
+    "call_ended_time": "2026-05-02T11:50:37.547521Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Lenox Medical Clinic If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Address"
+      },
+      {
+        "role": "agent",
+        "message": "Our clinic is located at 3042 Oakcliff Road, Suite 200 B, in Atlanta, Georgia 30340. Is there anything else I can help you with today?"
+      },
+      {
+        "role": "user",
+        "message": "Yes, repeat."
+      },
+      {
+        "role": "agent",
+        "message": "Sure —3042 Oakcliff Road, Suite 200 B, Atlanta, Georgia 30340. Anything else?"
+      },
+      {
+        "role": "user",
+        "message": "No."
+      },
+      {
+        "role": "agent",
+        "message": "Thanks for calling — take care!"
+      }
+    ]
+  },
+  {
+    "id": 6918,
+    "call_record_id": 6925,
+    "call_started_time": "2026-05-22T17:01:17.006929Z",
+    "call_ended_time": "2026-05-22T17:04:08.006929Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Greenfield Dental. If this is a life-threatening emergency, please hang up and call nine one one. How can I help you today?"
+      },
+      {
+        "role": "user",
+        "message": "Thank you."
+      },
+      {
+        "role": "agent",
+        "message": "Of..."
+      },
+      {
+        "role": "user",
+        "message": "Can you please fix my upcoming appointment?"
+      },
+      {
+        "role": "agent",
+        "message": "Sure, I can help with that! Are you looking to reschedule or cancel your appointment?"
+      },
+      {
+        "role": "user",
+        "message": "I want to cancel my upcoming appointments."
+      },
+      {
+        "role": "agent",
+        "message": "Of course. I'll need to verify your identity first..."
+      },
+      {
+        "role": "user",
+        "message": "okay"
+      },
+      {
+        "role": "agent",
+        "message": "Could I get your last name please?"
+      },
+      {
+        "role": "user",
+        "message": "Jordan"
+      },
+      {
+        "role": "agent",
+        "message": "And what's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "on January 1st, 2000"
+      },
+      {
+        "role": "agent",
+        "message": "Let me pull up your information right now."
+      },
+      {
+        "role": "agent",
+        "message": "I found your record. Just to confirm, is this Ben Jordan?"
+      },
+      {
+        "role": "user",
+        "message": "yes"
+      },
+      {
+        "role": "agent",
+        "message": "Let me pull up your upcoming appointments."
+      },
+      {
+        "role": "agent",
+        "message": "I can see you have three upcoming appointments, all on Monday, June first:\n\nOne at eight fifteen in the morning with Julia, one at nine ten in the morning with Julia, and one at twelve thirty in the afternoon with Dr. Brannon Gunnell.\n\nWhich one would you like to cancel, or would you like to cancel all of them?"
+      },
+      {
+        "role": "user",
+        "message": "cancel all those"
+      },
+      {
+        "role": "agent",
+        "message": "Just to confirm — you'd like to cancel all three appointments on Monday, June first: eight fifteen AM with Julia, nine ten AM with Julia, and twelve thirty PM with Dr. Brannon Gunnell. Is that correct?"
+      },
+      {
+        "role": "user",
+        "message": "yes cancel"
+      },
+      {
+        "role": "agent",
+        "message": "I also want to let you know that since these appointments are less than 24 hours... actually, since they're on June first and today is May twenty-second, you're within the cancellation window, so no fee applies. Let me go ahead and cancel all three now."
+      },
+      {
+        "role": "agent",
+        "message": "Cancelling your second appointment now."
+      },
+      {
+        "role": "agent",
+        "message": "And cancelling your third appointment."
+      },
+      {
+        "role": "agent",
+        "message": "All three appointments have been cancelled. Is there anything else I can help you with today?"
+      },
+      {
+        "role": "user",
+        "message": "Can you switch my upcoming appointments?"
+      },
+      {
+        "role": "agent",
+        "message": "Just to clarify, do you mean you'd like to reschedule new appointments since the ones we just cancelled are no..."
+      },
+      {
+        "role": "user",
+        "message": "No, I want to get my upcoming appointments."
+      },
+      {
+        "role": "agent",
+        "message": "Let me check that for you."
+      },
+      {
+        "role": "agent",
+        "message": "It looks like you don't have any upcoming appointments on file. Would you like to schedule a new one?"
+      },
+      {
+        "role": "user",
+        "message": "No, bye."
+      },
+      {
+        "role": "agent",
+        "message": "Thanks, Ben! Have a great..."
+      },
+      {
+        "role": "user",
+        "message": "No, bye."
+      }
+    ]
+  },
+  {
+    "id": 6919,
+    "call_record_id": 6926,
+    "call_started_time": "2026-05-22T17:02:16.806800Z",
+    "call_ended_time": "2026-05-22T17:02:16.806800Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up..."
+      }
+    ]
+  },
+  {
+    "id": 6920,
+    "call_record_id": 6927,
+    "call_started_time": "2026-05-22T17:04:48.413850Z",
+    "call_ended_time": "2026-05-22T17:06:30.413850Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Hello?"
+      },
+      {
+        "role": "agent",
+        "message": "Hi, this is Olivia! Are you ..."
+      },
+      {
+        "role": "user",
+        "message": "Hello? Yeah, so, yes, I want a refill for one of the medicines."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, I can help with that! Can I get your last name first?"
+      },
+      {
+        "role": "user",
+        "message": "Chargenti, C-H-A-G-A-N-T-I, and date of birth is 10th December, 1964."
+      },
+      {
+        "role": "agent",
+        "message": "Just to confirm — your last name starts with C as in Charlie, is that right?"
+      },
+      {
+        "role": "agent",
+        "message": "Yes, C as in Charlie — got it! I've confirmed your record. What medication would you like refilled?"
+      },
+      {
+        "role": "user",
+        "message": "This medication, V-E-R-Q-U-V-O."
+      },
+      {
+        "role": "agent",
+        "message": "Let me search that for you!"
+      },
+      {
+        "role": "agent",
+        "message": "I found Verquvo in our system. Just to confirm — is this the tablet form you take orally?"
+      },
+      {
+        "role": "user",
+        "message": "Yes, tablet form and 5MG. What do you..."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me submit that refill request for you now!"
+      },
+      {
+        "role": "agent",
+        "message": "Done — the refill request has been submitted! Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "No, nothing. Thank you."
+      }
+    ]
+  },
+  {
+    "id": 6921,
+    "call_record_id": 6928,
+    "call_started_time": "2026-05-22T17:08:44.923265Z",
+    "call_ended_time": "2026-05-22T17:09:36.923265Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Schedule appointment."
+      },
+      {
+        "role": "agent",
+        "message": "Sure! Are you a new patient or an existing patient with..."
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Are you a new patient or an existing patient with us?"
+      },
+      {
+        "role": "user",
+        "message": "New."
+      },
+      {
+        "role": "agent",
+        "message": "Got it! What's the reason for your visit?"
+      },
+      {
+        "role": "user",
+        "message": "Medication refills."
+      },
+      {
+        "role": "agent",
+        "message": "For a new patient, I'd actually need to get you set up with an office visit first — medication refills are typically handled once you've been seen by a provider. Would a general new patient visit work for you?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Great! Let me get your information to create your patient record. Can I start with your first name?..."
+      }
+    ]
+  },
+  {
+    "id": 6922,
+    "call_record_id": 6929,
+    "call_started_time": "2026-05-22T17:17:49.303016Z",
+    "call_ended_time": "2026-05-22T17:18:04.303016Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Talk to the agent."
+      },
+      {
+        "role": "agent",
+        "message": "Front desk staff isn't available right now — I can leave a message for the assigned nurse and they'll follow up with you. Would that work..."
+      }
+    ]
+  },
+  {
+    "id": 6923,
+    "call_record_id": 6930,
+    "call_started_time": "2026-05-22T17:18:56.692427Z",
+    "call_ended_time": "2026-05-22T17:19:10.692427Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "I need to speak to Peyton, please."
+      },
+      {
+        "role": "agent",
+        "message": "Front desk staff isn't available right now — I can leave a message for the assigned nurse and they'll follow up with you. Would that work..."
+      }
+    ]
+  },
+  {
+    "id": 2452,
+    "call_record_id": 2457,
+    "call_started_time": "2025-11-10T05:05:13.115481Z",
+    "call_ended_time": "2026-05-02T10:57:40.436563Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello, I am Olivia from Martha's Dispensary. How can I help you today?"
+      },
+      {
+        "role": "user",
+        "message": "Yeah, hi."
+      },
+      {
+        "role": "agent",
+        "message": "Hi there! How can I assist you today?"
+      },
+      {
+        "role": "user",
+        "message": "I'm just doing an appointment."
+      },
+      {
+        "role": "agent",
+        "message": "I'd be happy to help you with an appointment. Are you an existing patient with us, or is this your first visit to our clinic?"
+      },
+      {
+        "role": "user",
+        "message": "No, I'm an existing one."
+      },
+      {
+        "role": "agent",
+        "message": "Great! And what would you like to do today? Are you looking to schedule a new appointment, reschedule an existing one, or cancel an appointment?"
+      },
+      {
+        "role": "user",
+        "message": "Schedule..."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! I can help you schedule a new appointment. What date works best for you?"
+      },
+      {
+        "role": "user",
+        "message": "..."
+      },
+      {
+        "role": "agent",
+        "message": "I'm..."
+      },
+      {
+        "role": "user",
+        "message": "Next week... Tuesday."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, that's Tuesday, November 18th. Does that sound right?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! Before I check availability, I'll need to verify your information. Can I have your last name and date of birth, please?"
+      },
+      {
+        "role": "user",
+        "message": "My last name is Smith."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Mr. or Ms. Smith. And what's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "22 September 2000"
+      },
+      {
+        "role": "agent",
+        "message": "Great, Michael! I've got you in our system. Now let me check availability for Tuesday, November 18th."
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry, but we don't have any availability on November 18th. Would you like to try a different date?"
+      },
+      {
+        "role": "user",
+        "message": "19. Hmm?"
+      },
+      {
+        "role": "agent",
+        "message": "Sure, let me check November 19th for you."
+      },
+      {
+        "role": "agent",
+        "message": "..."
+      },
+      {
+        "role": "user",
+        "message": "Okay."
+      },
+      {
+        "role": "agent",
+        "message": "Great! We have availability on Wednesday, November 19th. We have both morning and afternoon openings that day. Do you prefer morning or afternoon?"
+      },
+      {
+        "role": "user",
+        "message": "Morning."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! Do you have a doctor preference, or is anyone fine?"
+      },
+      {
+        "role": "user",
+        "message": "No, I don't have any doctor preference."
+      },
+      {
+        "role": "agent",
+        "message": "Excellent! I can get you in with Dr. John Doe at 8:00 AM or 9:00 AM. Which works better for you?"
+      },
+      {
+        "role": "user",
+        "message": "9am."
+      },
+      {
+        "role": "agent",
+        "message": "Great! And what's the reason for your visit today?"
+      },
+      {
+        "role": "user",
+        "message": "Lenny."
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry, I didn't quite catch that. What's the reason for your appointment? For example, a cleaning,..."
+      },
+      {
+        "role": "user",
+        "message": "Dental Cleaning"
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! Let me confirm the details. I'll schedule you with Dr. John Doe on Wednesday, November 19th at 9:00 AM for a dental cleaning. Is that correct?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "user",
+        "message": "That's correct."
+      },
+      {
+        "role": "agent",
+        "message": "Let me book that for you."
+      },
+      {
+        "role": "agent",
+        "message": "I apologize, but I'm experiencing a technical issue with our booking system. Let me try that again for you."
+      },
+      {
+        "role": "user",
+        "message": "I don't know."
+      },
+      {
+        "role": "agent",
+        "message": "I apologize for the confusion. I'm having a technical issue with our booking system right now. I have all your information noted -..."
+      }
+    ]
+  },
+  {
+    "id": 6924,
+    "call_record_id": 6931,
+    "call_started_time": "2026-05-22T17:20:15.497645Z",
+    "call_ended_time": "2026-05-22T17:20:15.497645Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?..."
+      }
+    ]
+  },
+  {
+    "id": 2456,
+    "call_record_id": 2461,
+    "call_started_time": "2025-11-10T06:26:45.370004Z",
+    "call_ended_time": "2026-05-02T10:57:40.436563Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello, I am Olivia from Martha's Dispensary. How can I help you today?"
+      },
+      {
+        "role": "user",
+        "message": "I would like to schedule an appointment."
+      },
+      {
+        "role": "agent",
+        "message": "I'd be happy to help you schedule an appointment! Are you an existing patient with us, or is this your first visit to our clinic?"
+      },
+      {
+        "role": "user",
+        "message": "Existing patient."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! To pull up your records, I'll need your last name and date of birth, please."
+      },
+      {
+        "role": "user",
+        "message": "Yeah."
+      },
+      {
+        "role": "agent",
+        "message": "Could you please tell me your..."
+      },
+      {
+        "role": "user",
+        "message": "My last name? My last name is Smith and my date of birth is 22nd of September, 2000."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Michael! I've got your information pulled up. What date would work best for your appointment?"
+      },
+      {
+        "role": "user",
+        "message": "Sometime tomorrow."
+      },
+      {
+        "role": "agent",
+        "message": "That would be Tuesday, November 11th. Let me check availability for that date."
+      },
+      {
+        "role": "agent",
+        "message": "Great! We have availability tomorrow, November 11th. We have openings in both the morning and afternoon. Which would you prefer?..."
+      },
+      {
+        "role": "user",
+        "message": "Thank you."
+      },
+      {
+        "role": "agent",
+        "message": "You're welcome! So would you prefer a morning or afternoon appointment tomorrow?"
+      },
+      {
+        "role": "user",
+        "message": "Afternoon."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! Do you have a preference for which doctor you'd like to see, or is anyone fine?"
+      },
+      {
+        "role": "user",
+        "message": "Yeah, who is available for tomorrow, actually?"
+      },
+      {
+        "role": "agent",
+        "message": "For tomorrow, we have Dr. John Doe and Dr. Jane Smith both available in the afternoon. Would you like to see either of them, or do you have a preference?"
+      },
+      {
+        "role": "user",
+        "message": "How about Dr. James?"
+      },
+      {
+        "role": "agent",
+        "message": "I don't see Dr. James in our clinic. We have Dr. John Doe and Dr. Jane Smith available. Would you like to schedule with one of them instead?"
+      },
+      {
+        "role": "user",
+        "message": "Yeah, let's go with Jane Smith."
+      },
+      {
+        "role": "agent",
+        "message": "Excellent choice! Dr. Jane Smith has three PM available tomorrow at 3:00 PM or 4:00 PM. Which time works better for you?"
+      },
+      {
+        "role": "user",
+        "message": "4 pm."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! Before I book this, could you tell me what brings you in? What's the reason for your visit?"
+      },
+      {
+        "role": "user",
+        "message": "Just a minor tooth injury."
+      },
+      {
+        "role": "agent",
+        "message": "Understood. So let me confirm: I'll schedule you with Dr. Jane Smith on Tuesday, November 11th at 4:00 PM for a minor tooth injury. Does that sound right?"
+      },
+      {
+        "role": "user",
+        "message": "Yes, yes."
+      },
+      {
+        "role": "agent",
+        "message": "I see you already have two appointments scheduled for tomorrow, November 11th. Our policy allows a maximum of two appointments per day. Would you like to reschedule one of your existing appointments, or would you prefer to book this for a different day?"
+      }
+    ]
+  },
+  {
+    "id": 6925,
+    "call_record_id": 6932,
+    "call_started_time": "2026-05-22T17:22:14.751775Z",
+    "call_ended_time": "2026-05-22T17:22:14.751775Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical ..."
+      }
+    ]
+  },
+  {
+    "id": 6926,
+    "call_record_id": 6933,
+    "call_started_time": "2026-05-22T17:25:01.339514Z",
+    "call_ended_time": "2026-05-22T17:28:30.339514Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "So, to our representative."
+      },
+      {
+        "role": "agent",
+        "message": "I'd be happy to help! Front desk staff isn't available right now, but I can leave a message for the assigned nurse and they'll follow up with you. Would that work?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Sure — may I ask what this is regarding?"
+      },
+      {
+        "role": "user",
+        "message": "I need my result as soon as possible and nobody call me back. I'm already waiting five business days for what was promised me and no response. I need my result today. How can I get this and anybody can call me back because no promises were kept?"
+      },
+      {
+        "role": "agent",
+        "message": "I completely understand your frustration, and I'm sorry you've been waiting that long. Let me get a message to the right person so they can follow up with you.\n\nCan I get your first name?"
+      },
+      {
+        "role": "user",
+        "message": "My first name is Daria. It's D-A-R-I-A"
+      },
+      {
+        "role": "agent",
+        "message": "Got it, Daria. And your last name?"
+      },
+      {
+        "role": "user",
+        "message": "Zarafola, V-D-O-R-O V-P-S-O-V A"
+      },
+      {
+        "role": "agent",
+        "message": "Let me get that spelled out — could you say your last name one more time, letter by letter? I want to make sure I get it right."
+      },
+      {
+        "role": "user",
+        "message": "Z like zebra, Z like dog, O like Oscar, R like robot, O like Oscar, B like Victor T like a Tom O likes Oscar B likes Victor A likes Apple"
+      },
+      {
+        "role": "agent",
+        "message": "Just to confirm — your last name is Zarobotoba, is that right?"
+      },
+      {
+        "role": "user",
+        "message": "No"
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry about that! Could you try spelling it out one more time, nice and slow? I want to make sure I get every letter right."
+      },
+      {
+        "role": "user",
+        "message": "Z like zebra, D like dog, O like Oscar, R like Robert, O like Oscar, V like Victor, C like Tom, O like Oscar, V like Victor, A like Apple"
+      },
+      {
+        "role": "agent",
+        "message": "So your last name is Zdorovtsova — is that right?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect, thank you Daria. And what's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "July 30th, 1989."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me look up your record real quick."
+      },
+      {
+        "role": "agent",
+        "message": "I've got your record, Daria. Let me send that message to the care team right now."
+      },
+      {
+        "role": "agent",
+        "message": "A message has been sent to the assigned nurse — they'll follow up with you as soon as possible. I've noted the urgency and that you've been waiting five business days. I'm really sorry for the inconvenience, Daria. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "No."
+      },
+      {
+        "role": "agent",
+        "message": "I hope you get your results very soon. Take care, Daria!..."
+      }
+    ]
+  },
+  {
+    "id": 6927,
+    "call_record_id": 6934,
+    "call_started_time": "2026-05-22T17:25:14.760680Z",
+    "call_ended_time": "2026-05-22T17:26:03.760680Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Leave a voicemail."
+      },
+      {
+        "role": "agent",
+        "message": "I'm not able to leave voicemails, but I can help pass along a message to our front desk team and they'll follow up with you. May I ask what this is regarding?"
+      },
+      {
+        "role": "user",
+        "message": "Referral."
+      },
+      {
+        "role": "agent",
+        "message": "Sure! And could I get your name for the message?"
+      },
+      {
+        "role": "user",
+        "message": "Doris C.?"
+      },
+      {
+        "role": "agent",
+        "message": "Got it, Doris. And what's your last name?"
+      },
+      {
+        "role": "user",
+        "message": "Cordero."
+      },
+      {
+        "role": "agent",
+        "message": "Thanks, Doris. And could I get your date of birth?"
+      }
+    ]
+  },
+  {
+    "id": 6928,
+    "call_record_id": 6935,
+    "call_started_time": "2026-05-22T17:25:34.538611Z",
+    "call_ended_time": "2026-05-22T17:26:39.538611Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "I got bit by something and I'm trying to figure out if I should come in or not."
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry to hear that! I can help you get scheduled if you'd like to come in and have it looked at. Are you experiencing any severe symptoms right now — like difficulty breathing, severe swelling, or signs of a serious allergic reaction?"
+      },
+      {
+        "role": "user",
+        "message": "Swelling is pretty bad."
+      },
+      {
+        "role": "agent",
+        "message": "If you're experiencing severe swelling, I'd strongly recommend seeking immediate care. If this is an emergency, please call nine-one-one right away or head to the nearest emergency room — I can't assess that through scheduling, but your safety comes first.\n\nIf the swelling is mild and you feel okay otherwise, I can absolutely get you scheduled to come in and have it checked out. What would you like to do?"
+      },
+      {
+        "role": "user",
+        "message": "I think I'll just handle it myself. Thank you."
+      },
+      {
+        "role": "agent",
+        "message": "Okay, please do keep a close eye on it — if things..."
+      }
+    ]
+  },
+  {
+    "id": 6929,
+    "call_record_id": 6936,
+    "call_started_time": "2026-05-22T17:32:28.559028Z",
+    "call_ended_time": "2026-05-22T17:34:19.559028Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Hi, I'd like to speak to, I guess, Nurse Lee. I saw her this morning. I got a drug that I was shocked, Paxlovid, and it costs over $800. I just want to know if there's another substitute."
+      },
+      {
+        "role": "agent",
+        "message": "I understand — that's quite a surprise with the cost! Unfortunately, medication-related questions like that are a bit outside what I can help with directly, but I can absolutely pass a message along to the care team and they'll follow up with you. \n\nCould I get your first and last name?"
+      },
+      {
+        "role": "user",
+        "message": "Yeah. It's Kang. Last name's Kong, K-O-N-G."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, and your first name?"
+      },
+      {
+        "role": "user",
+        "message": "Kang, K-A-N-G."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Kang! And could I get your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "January 25, 1961."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. And the best callback number for you — is it the number you're calling from today?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect. Let me send that message over to the care team right now."
+      },
+      {
+        "role": "agent",
+        "message": "A message has been sent to the care team — they'll follow up with you soon about the Paxlovid cost and possible alternatives. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "No, that's it. Thank you."
+      },
+      {
+        "role": "agent",
+        "message": "You're welcome, Kang! Hope everything works out — take care..."
+      }
+    ]
+  },
+  {
+    "id": 6930,
+    "call_record_id": 6937,
+    "call_started_time": "2026-05-22T17:33:00.353183Z",
+    "call_ended_time": "2026-05-22T17:37:08.353183Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "I need to make an appointment to see Grace next week."
+      },
+      {
+        "role": "agent",
+        "message": "I'd be happy to help you schedule an appointment with Dr. Grace! Are you a new or existing patient with us?"
+      },
+      {
+        "role": "user",
+        "message": "Existing?"
+      },
+      {
+        "role": "agent",
+        "message": "Got it! Let me pull up your record. Can I get your last name?"
+      },
+      {
+        "role": "user",
+        "message": "Davis Humphreys."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you! Just to confirm — your last name starts with H as in Hotel, is that right?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "And what's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "August 15th, 1974."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. And is the number you're calling from the same one we have on file?"
+      },
+      {
+        "role": "user",
+        "message": "Yes, ma'am."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect, let me look that up for you!"
+      },
+      {
+        "role": "agent",
+        "message": "Got it, Catherine! I found your record. What's the reason for your visit with Dr. Grace next week?"
+      },
+      {
+        "role": "user",
+        "message": "To follow up with my hormones."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, a follow-up visit for hormones. Which location would you prefer — we have several around the area. Would you like to come to the Windermere clinic in..."
+      },
+      {
+        "role": "user",
+        "message": "Baldwin. Baldwin."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, Baldwin! Let me check which providers are available there."
+      },
+      {
+        "role": "agent",
+        "message": "I found Dr. Grace Acero-Smith at the Baldwin location. I'll check her availability for next week — do you have a preferred day, or would you like the earliest available?"
+      },
+      {
+        "role": "user",
+        "message": "Earliest available."
+      },
+      {
+        "role": "agent",
+        "message": "Let me check that for you!"
+      },
+      {
+        "role": "agent",
+        "message": "I have Thursday, May 28th available with Dr. Grace. Would that work for you?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Let me grab the available time slots for that day!"
+      },
+      {
+        "role": "agent",
+        "message": "Do you have a preference for morning or afternoon?"
+      },
+      {
+        "role": "user",
+        "message": "Afternoon."
+      },
+      {
+        "role": "agent",
+        "message": "I have 10:15 AM and 12:00 PM available — since you prefer afternoon, how about 12:00 PM or 1:00 PM?"
+      },
+      {
+        "role": "user",
+        "message": "How about 1pm?"
+      },
+      {
+        "role": "agent",
+        "message": "I have 1:00 PM available! Does that work for you?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Great! Anything else you'd like me to pass along to Dr. Grace?"
+      },
+      {
+        "role": "user",
+        "message": "No thank you."
+      },
+      {
+        "role": "agent",
+        "message": "Got it! And will you be using insurance, or paying out of pocket today?"
+      },
+      {
+        "role": "user",
+        "message": "Insurance."
+      },
+      {
+        "role": "agent",
+        "message": "Let me check what we have on file for you!"
+      },
+      {
+        "role": "agent",
+        "message": "I can see you have Aetna on file — would you like to use that, or are you on a different plan now?"
+      },
+      {
+        "role": "user",
+        "message": "Aetna."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! So I've got Catherine coming in on Thursday, May 28th at 1:00 PM with Grace Acero-Smith at the Baldwin location for a hormone follow-up — does that all sound right?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Let me get that booked for you!"
+      },
+      {
+        "role": "agent",
+        "message": "You're all set, Catherine — we'll see you Thursday! Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "No this was wonderful, thank you!"
+      },
+      {
+        "role": "agent",
+        "message": "So glad I could help! Have a wonderful day, take care!"
+      }
+    ]
+  },
+  {
+    "id": 6931,
+    "call_record_id": 6938,
+    "call_started_time": "2026-05-22T17:33:31.626378Z",
+    "call_ended_time": "2026-05-22T17:35:20.626378Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Representative."
+      },
+      {
+        "role": "agent",
+        "message": "Front desk staff isn't available right now — I can leave a message for the assigned nurse and they'll follow up with you. Would that work?"
+      },
+      {
+        "role": "user",
+        "message": "Representative."
+      },
+      {
+        "role": "agent",
+        "message": "I understand you'd prefer to speak with someone directly. Front desk staff isn't available right now, but I can leave a message and have them follow up with you soon. Would that work, or is there something I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "Representative."
+      },
+      {
+        "role": "agent",
+        "message": "I hear you — let me get a message to the team for you. May I ask what this is regarding so I can pass along the right details?"
+      },
+      {
+        "role": "user",
+        "message": "Referral."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me get a few details so I can pass this along. Can I get your first and last name?"
+      },
+      {
+        "role": "user",
+        "message": "Benchmark Physical Therapy."
+      },
+      {
+        "role": "agent",
+        "message": "It sounds like you may be calling on behalf of Benchmark Physical Therapy rather than as a patient. Could you confirm — are you a patient, or are you calling from Benchmark Physical Therapy?"
+      },
+      {
+        "role": "user",
+        "message": "Benchmark Physical Therapy."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me pass this along to the right person for you."
+      },
+      {
+        "role": "agent",
+        "message": "I've passed that along to the right person — they'll be in touch if needed. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "Leave a message."
+      },
+      {
+        "role": "agent",
+        "message": "I've already done that — a message has been sent to the assigned nurse with your details and the referral request. They'll follow up with you soon. Is there anything else I can help you with?"
+      }
+    ]
+  },
+  {
+    "id": 6932,
+    "call_record_id": 6939,
+    "call_started_time": "2026-05-22T17:35:40.436100Z",
+    "call_ended_time": "2026-05-22T17:43:57.436100Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Operator?"
+      },
+      {
+        "role": "agent",
+        "message": "Hi, this is Olivia! Are you calling about an appointment, a medication refill, or something else I can help with?"
+      },
+      {
+        "role": "user",
+        "message": "An appointment?"
+      },
+      {
+        "role": "agent",
+        "message": "Sure! Are you a new patient or an existing patient with us?"
+      },
+      {
+        "role": "user",
+        "message": "Existing patient."
+      },
+      {
+        "role": "agent",
+        "message": "Got it! Can I get your last name?"
+      },
+      {
+        "role": "user",
+        "message": "Passmore"
+      },
+      {
+        "role": "agent",
+        "message": "Just to confirm — your last name starts with P as in Papa, is that right?"
+      },
+      {
+        "role": "user",
+        "message": "Correct."
+      },
+      {
+        "role": "agent",
+        "message": "And what's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "August 10th of 1987."
+      },
+      {
+        "role": "agent",
+        "message": "Thanks! Is the number you're calling from the same one we have on file?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "One moment!"
+      },
+      {
+        "role": "agent",
+        "message": "Got it, I've got your record. What's the reason for your visit?"
+      },
+      {
+        "role": "user",
+        "message": "I need my medication."
+      },
+      {
+        "role": "agent",
+        "message": "Just to clarify — are you looking to schedule an appointment, or are you calling about a medication refill?"
+      },
+      {
+        "role": "user",
+        "message": "Medication refill."
+      },
+      {
+        "role": "agent",
+        "message": "Sure! What medication would you like refilled?"
+      },
+      {
+        "role": "user",
+        "message": "My Alpazolam and my Adderall."
+      },
+      {
+        "role": "agent",
+        "message": "I can look into both of those for you. Let me check on them now."
+      },
+      {
+        "role": "agent",
+        "message": "Both of those are classified as controlled medications — Alprazolam is a benzodiazepine and Adderall is a stimulant — so they require a monthly appointment before we can process a refill. Would you like me to schedule an appointment for you?"
+      },
+      {
+        "role": "user",
+        "message": "Yes,"
+      },
+      {
+        "role": "agent",
+        "message": "Sure! What's the reason for the visit — is this a follow-up for your medications?"
+      },
+      {
+        "role": "agent",
+        "message": "Do you have a preferred provider, or would you like me to check who's available?"
+      },
+      {
+        "role": "user",
+        "message": "Just check who's available."
+      },
+      {
+        "role": "agent",
+        "message": "Which location works best for you? We have options in Cumming, Alpharetta, Lawrenceville, Gainesville, Canton, and Baldwin."
+      },
+      {
+        "role": "user",
+        "message": "Essence."
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry, I didn't quite catch that — could you repeat which location you'd prefer? We have Cumming, Alpharetta, Lawrenceville, Gainesville, Canton, and..."
+      },
+      {
+        "role": "user",
+        "message": "Canton."
+      },
+      {
+        "role": "agent",
+        "message": "Got it — Canton it is! And what dates or timeframe works best for you?"
+      },
+      {
+        "role": "user",
+        "message": "As soon as available appointment."
+      },
+      {
+        "role": "agent",
+        "message": "Let me check that for you!"
+      },
+      {
+        "role": "agent",
+        "message": "I've got two options available — today, Friday May twenty-second, or Thursday May twenty-eighth, both with Jesse Mayo. Which works better for you?"
+      },
+      {
+        "role": "user",
+        "message": "Today."
+      },
+      {
+        "role": "agent",
+        "message": "Let me grab the available slots for today!"
+      },
+      {
+        "role": "agent",
+        "message": "I have afternoon slots available today. Would you prefer 1:45 PM or 2:30 PM?"
+      },
+      {
+        "role": "user",
+        "message": "2 30 p.m."
+      },
+      {
+        "role": "agent",
+        "message": "Do you have a preference for morning or afternoon? Just kidding — 2:30 PM it is! Anything else you'd like me to pass along to the provider?"
+      },
+      {
+        "role": "user",
+        "message": "Virtual visit."
+      },
+      {
+        "role": "agent",
+        "message": "Just to clarify — are you asking to switch this to a video visit instead of an in-clinic appointment?"
+      },
+      {
+        "role": "user",
+        "message": "Yes ma'am."
+      },
+      {
+        "role": "agent",
+        "message": "Got it! Since you're an established patient in Georgia, I can look into that for you. Let me check availability for a video visit today instead."
+      },
+      {
+        "role": "agent",
+        "message": "I have video visit availability today with Grace Elena Acero-Smith. Let me grab the time slots!"
+      },
+      {
+        "role": "agent",
+        "message": "Great — I've got 2:30 PM available for a video visit today with Grace Elena Acero-Smith. Would that work, or would you prefer 2:45 PM?"
+      },
+      {
+        "role": "user",
+        "message": "2 30"
+      },
+      {
+        "role": "agent",
+        "message": "Perfect! Anything else you'd like me to pass along to the provider?"
+      },
+      {
+        "role": "user",
+        "message": "Please send the link so I can be ready to log in."
+      },
+      {
+        "role": "agent",
+        "message": "I'll make sure to note that. Will you be using insurance today, or paying out of pocket?"
+      },
+      {
+        "role": "user",
+        "message": "Insurance"
+      },
+      {
+        "role": "agent",
+        "message": "What insurance will you be using?"
+      },
+      {
+        "role": "user",
+        "message": "UnitedHealthcare, Medicaid and Medicare,"
+      },
+      {
+        "role": "agent",
+        "message": "Let me check that against our accepted insurances!"
+      },
+      {
+        "role": "agent",
+        "message": "I can see both United Healthcare and Medicare are accepted. Let me also check on the existing coverage you have on file, and look up the payer IDs — all at the same time!\n\nCould you tell me which plan is your primary insurance — is it the UnitedHealthcare Medicaid or Medicare?"
+      },
+      {
+        "role": "user",
+        "message": "Both."
+      },
+      {
+        "role": "agent",
+        "message": "Got it! Which one would you like to use as your primary for this visit — UnitedHealthcare or Medicare?"
+      },
+      {
+        "role": "user",
+        "message": "UnitedHealthcare."
+      },
+      {
+        "role": "agent",
+        "message": "What's the member ID on your UnitedHealthcare card?"
+      },
+      {
+        "role": "user",
+        "message": "T3 NN 0 C U 9 0"
+      },
+      {
+        "role": "agent",
+        "message": "Got it — let me look that up for you!"
+      },
+      {
+        "role": "agent",
+        "message": "Insurance verified successfully! Let me now save that coverage and get everything booked."
+      },
+      {
+        "role": "agent",
+        "message": "Great, insurance saved! Now let me confirm the booking details before I finalize everything.\n\nSo I've got Tiangela coming in today, Friday May twenty-second at two-thirty PM for a video visit with Grace Elena Acero-Smith for a medication follow-up, with UnitedHealthcare on file. I'll also note that she'd like the video visit link sent ahead of time. Does that all sound right?"
+      },
+      {
+        "role": "user",
+        "message": ". Yes, ma'am."
+      },
+      {
+        "role": "agent",
+        "message": "You're all set! Your video visit is booked for today at two-thirty PM with Grace Elena Acero-Smith. You'll receive a confirmation, and the team will have your video link ready. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "That'll be all."
+      },
+      {
+        "role": "agent",
+        "message": "Great, take care Tiangela! Have a wonderful day!"
+      }
+    ]
+  },
+  {
+    "id": 6933,
+    "call_record_id": 6940,
+    "call_started_time": "2026-05-22T17:39:15.078103Z",
+    "call_ended_time": "2026-05-22T17:40:22.078103Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Vaccine number, please."
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry, I'm not able to provide vaccine information through this line. I can help you with scheduling appointments, medication refills, or connecting you with our front desk team. Is there anything along those lines I..."
+      },
+      {
+        "role": "user",
+        "message": "Connect with front desk team."
+      },
+      {
+        "role": "agent",
+        "message": "Sure — the front desk staff isn't available right now, but I can leave a message and they'll follow up with you. Would that work?"
+      },
+      {
+        "role": "user",
+        "message": "Do you have access to give me a SACS number?"
+      },
+      {
+        "role": "agent",
+        "message": "I'm not able to help with that through this line. What I can do is schedule appointments, handle medication refills, or pass a message along to our front desk team. Would you like me to leave a message for them?"
+      },
+      {
+        "role": "user",
+        "message": "Yes"
+      },
+      {
+        "role": "agent",
+        "message": "Sure! May I ask what this is regarding so I can include it in the message?..."
+      }
+    ]
+  },
+  {
+    "id": 6934,
+    "call_record_id": 6941,
+    "call_started_time": "2026-05-22T17:40:59.707014Z",
+    "call_ended_time": "2026-05-22T17:41:39.707014Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello, thank you for calling Alpha OBGYN. This call may be recorded for quality and training purposes. If this is a medical emergency, please hang up now and dial nine-one-one. Otherwise, how can I help you today?"
+      },
+      {
+        "role": "user",
+        "message": "Connect me to the front desk."
+      },
+      {
+        "role": "agent",
+        "message": "Of course — can I ask what this is regarding? I may be able to help you directly and save you some time."
+      },
+      {
+        "role": "user",
+        "message": "Connect me to the front desk."
+      },
+      {
+        "role": "agent",
+        "message": "Of course, please hold while I transfer you."
+      },
+      {
+        "role": "agent",
+        "message": "Please hold while I transfer you now."
+      }
+    ]
+  },
+  {
+    "id": 6935,
+    "call_record_id": 6942,
+    "call_started_time": "2026-05-22T17:43:46.802415Z",
+    "call_ended_time": "2026-05-22T17:46:08.802415Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "I need a refill for my prescription."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, I can help with..."
+      },
+      {
+        "role": "user",
+        "message": "Okay, my name is Aviciiak Palanjian and I'm patient of Dr. Cotapeli. I need refill for my medication, Atenolol."
+      },
+      {
+        "role": "agent",
+        "message": "I can help with that! Let me pull up your record first. What's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "November 30, 1939."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. And is the phone number you're calling from the one we have on file for you?"
+      },
+      {
+        "role": "user",
+        "message": "It's 770. Is it with 770?"
+      },
+      {
+        "role": "agent",
+        "message": "Yes, the number you're calling from starts with 770 — is that the one we have..."
+      },
+      {
+        "role": "user",
+        "message": "Hello? Yes, yeah that's the one. Yes that's the one"
+      },
+      {
+        "role": "agent",
+        "message": "Perfect, let me look that up for you!"
+      },
+      {
+        "role": "agent",
+        "message": "Got it, I found your record. Now let me search for Atenolol in our system."
+      },
+      {
+        "role": "agent",
+        "message": "Atenolol is a blood pressure medication, which is a maintenance medication. Let me check your recent appointments."
+      },
+      {
+        "role": "agent",
+        "message": "I can see you had an appointment on April twenty-ninth — that's within the last three months. I'll send a message to the care team to review your recent visits and they'll follow up with you on the Atenolol refill."
+      },
+      {
+        "role": "agent",
+        "message": "I've sent a message to the care team — they'll review your recent visits and follow up with you on the refill. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "No that's all thank you"
+      },
+      {
+        "role": "agent",
+        "message": "You're welcome!..."
+      },
+      {
+        "role": "user",
+        "message": "And will I hear, will you send me a text or something that it is approved or not?"
+      },
+      {
+        "role": "agent",
+        "message": "The care team will follow up with you directly — they'll reach out to you at the number we have on..."
+      },
+      {
+        "role": "user",
+        "message": "Okay. Okay. That's fine. Thank you."
+      },
+      {
+        "role": "agent",
+        "message": "You're..."
+      },
+      {
+        "role": "user",
+        "message": "Anything else? Okay, bye."
+      }
+    ]
+  },
+  {
+    "id": 6936,
+    "call_record_id": 6943,
+    "call_started_time": "2026-05-22T17:47:58.739022Z",
+    "call_ended_time": "2026-05-22T17:48:28.739022Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Need to schedule a television."
+      },
+      {
+        "role": "agent",
+        "message": "Just to clarify — are you looking to schedule a video visit with one of our providers?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Sure! Are you a new or existing patient with us?"
+      },
+      {
+        "role": "user",
+        "message": "Exactly."
+      },
+      {
+        "role": "agent",
+        "message": "Let me ask that a bit more clearly — have you been seen at Windermere Medical Group before, or would this be your first visit with us..."
+      }
+    ]
+  },
+  {
+    "id": 6937,
+    "call_record_id": 6944,
+    "call_started_time": "2026-05-22T17:50:54.227867Z",
+    "call_ended_time": "2026-05-22T17:52:46.227867Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello, thank you for calling Alpha OBGYN. This call may be recorded for quality and training purposes. If this is a medical emergency, please hang up now and dial nine-one-one. Otherwise, how can I help you today?"
+      },
+      {
+        "role": "user",
+        "message": "Appointment."
+      },
+      {
+        "role": "agent",
+        "message": "[Happy] Of course! Are you looking to schedule a new appointment, reschedule an existing one, or cancel one?"
+      },
+      {
+        "role": "user",
+        "message": "New appointment."
+      },
+      {
+        "role": "agent",
+        "message": "Are you a new patient with us, or have you been seen here before?"
+      },
+      {
+        "role": "user",
+        "message": "New patient."
+      },
+      {
+        "role": "agent",
+        "message": "What brings you in — what's the reason for your visit?"
+      },
+      {
+        "role": "user",
+        "message": "Problem visit."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Can you tell me a little more about what's going on? For example, is it pain, an infection, irregular periods, or something else?"
+      },
+      {
+        "role": "user",
+        "message": "Something else."
+      },
+      {
+        "role": "agent",
+        "message": "No problem. Just to make sure I get you to the right visit type — is it a gynecology-related concern, or something different?"
+      },
+      {
+        "role": "user",
+        "message": "Gynecology."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, I'll get you set up for a gynecology problem visit. Now, how will you be paying — do you have insurance, or will you be self-paying?"
+      },
+      {
+        "role": "user",
+        "message": "Self-pay."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Which location works better for you — Alpharetta or Cumming?"
+      },
+      {
+        "role": "user",
+        "message": "Alpharetta."
+      },
+      {
+        "role": "agent",
+        "message": "And when would you like to come in? Do you have a preferred date, or would you like the earliest available?"
+      },
+      {
+        "role": "user",
+        "message": "..."
+      },
+      {
+        "role": "agent",
+        "message": "..."
+      },
+      {
+        "role": "user",
+        "message": "Uh, Wednesday the-- May 27th."
+      },
+      {
+        "role": "agent",
+        "message": "[Patient] Got it, Wednesday May 27th. Let me check what's available for you.\n\nBut first, I'll need to get a few details to create your patient record. Can I start with your first name?"
+      }
+    ]
+  },
+  {
+    "id": 6938,
+    "call_record_id": 6945,
+    "call_started_time": "2026-05-22T17:58:33.724633Z",
+    "call_ended_time": "2026-05-22T17:58:33.724633Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      }
+    ]
+  },
+  {
+    "id": 6939,
+    "call_record_id": 6946,
+    "call_started_time": "2026-05-22T18:00:09.627177Z",
+    "call_ended_time": "2026-05-22T18:02:12.627177Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello, thank you for calling Alpha OBGYN. This call may be recorded for quality and training purposes. If this is a medical emergency, please hang up now and dial nine-one-one. Otherwise, how can I help you today?"
+      },
+      {
+        "role": "user",
+        "message": "Uh, operator, please."
+      },
+      {
+        "role": "agent",
+        "message": "Of course — can I ask what this is regarding? I may be able to help you out directly, and if not, I'll make sure you're connected with someone right away."
+      },
+      {
+        "role": "user",
+        "message": "Um, I need to schedule an appointment."
+      },
+      {
+        "role": "agent",
+        "message": "I'd be happy to help you with that! Are you a new patient or have you been seen here before?"
+      },
+      {
+        "role": "user",
+        "message": "I need pricing."
+      },
+      {
+        "role": "agent",
+        "message": "For pricing and cost questions, that's something our team handles directly. Can I get your name and a good callback number in case we need to follow up?\n\nActually, let me ask — are you looking for..."
+      },
+      {
+        "role": "user",
+        "message": "Shalika Hunter."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Shalika! And can I get a good callback number for you, in case it's different from the one you're calling from?"
+      },
+      {
+        "role": "user",
+        "message": "404-936-1494."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, that matches the number you're calling from. And what specifically are you looking to get pricing on — is it for a particular visit type or service?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Sure! What type of visit or service are you asking about?"
+      },
+      {
+        "role": "user",
+        "message": "A consultation."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. For specific pricing and cost questions, our front desk team would be the best ones to help with that. Let me make sure someone follows up with you. One moment!"
+      },
+      {
+        "role": "agent",
+        "message": "I've let our team know, and someone will be in touch with you about pricing for a consultation. Is there anything else I can help you with today?"
+      },
+      {
+        "role": "user",
+        "message": "No."
+      },
+      {
+        "role": "agent",
+        "message": "[happy] No problem at all, Shalika! Have a great day!"
+      }
+    ]
+  },
+  {
+    "id": 9054,
+    "call_record_id": 9061,
+    "call_started_time": "2026-06-02T20:00:23.904494Z",
+    "call_ended_time": "2026-06-02T20:00:43.904494Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Lenox Medical Clinic. If this is a medical emergency, please hang up and call nine one one. How can I help you today? I can also assist in Spanish,Hindi,Bengali,or Nepali"
+      },
+      {
+        "role": "user",
+        "message": "Hi. I got a missed call from this number.My name is Francesca with Bosvita Counseling.I can be reached at 404-660-7676. Thank you."
+      }
+    ]
+  },
+  {
+    "id": 9743,
+    "call_record_id": 9750,
+    "call_started_time": "2026-06-04T15:57:16.914614Z",
+    "call_ended_time": "2026-06-04T15:58:44.914614Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "I called yesterday for a school note, and they said it would either be emailed to me or sent to my number, but I never received anything."
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry to hear that! Let me get a message over to the front desk team so they can look into that for you. Can I get your name?"
+      },
+      {
+        "role": "user",
+        "message": "Neha. N-A-E-H-A. My last name is Nair, N-A-Y-A-R."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, Neha Nayar. And can I get your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "August 9, 2004."
+      },
+      {
+        "role": "agent",
+        "message": "And is the best callback number the one you're calling from today?"
+      },
+      {
+        "role": "user",
+        "message": "Yes, ma'am."
+      },
+      {
+        "role": "agent",
+        "message": "Let me send that message over for you right now."
+      },
+      {
+        "role": "agent",
+        "message": "All done! A message has been sent to the front desk team and they'll follow up with you soon. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "No, thank you."
+      },
+      {
+        "role": "agent",
+        "message": "You're welcome, Neha! Have a great day!"
+      }
+    ]
+  },
+  {
+    "id": 9745,
+    "call_record_id": 9752,
+    "call_started_time": "2026-06-04T16:00:17.424283Z",
+    "call_ended_time": "2026-06-04T16:01:40.424283Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Hi, my name is Shivani Koluru. I have a question regarding my lab report. Can I talk to operators?"
+      },
+      {
+        "role": "agent",
+        "message": "I totally understand — I can pass a message along to our front desk team and they'll follow up with you soon. Let me just pull up your record first. Could you share your last name for me?"
+      },
+      {
+        "role": "user",
+        "message": "K-O-L-L-U-R-U."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. And just to confirm — your last name starts with K as in Kilo, is that right?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "What's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "June 5, 1980."
+      },
+      {
+        "role": "agent",
+        "message": "And is the number you're calling from the one we have on file for you?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "One moment while I look that up."
+      },
+      {
+        "role": "agent",
+        "message": "Hmm, I wasn't able to find a record with that information. Could I get your first name to help narrow things down?"
+      },
+      {
+        "role": "user",
+        "message": "Shivani."
+      },
+      {
+        "role": "agent",
+        "message": "Let me try that search again."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, I found your record. I'll go ahead and send a message to our front desk team about your lab report question, and they'll follow up with you soon..."
+      }
+    ]
+  },
+  {
+    "id": 11772,
+    "call_record_id": 11779,
+    "call_started_time": "2026-06-10T19:01:12.505269Z",
+    "call_ended_time": "2026-06-10T19:02:46.505269Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Lenox Medical Clinic. If this is a medical emergency, please hang up and call nine one one. How can I help you today? I can also assist in Spanish,Hindi,Bengali,or Nepali"
+      },
+      {
+        "role": "user",
+        "message": "English."
+      },
+      {
+        "role": "agent",
+        "message": "Of course! Are you calling about an appointment, a medication refill, or is there something else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "Something else."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, what can I help you with today?"
+      },
+      {
+        "role": "user",
+        "message": "Prior authorization."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Prior authorizations are handled by our front desk team — I can create a message for them and have someone follow up with you. May I get your name and a brief description of what you need?"
+      },
+      {
+        "role": "user",
+        "message": "Aparna Day."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Aparna. And what's the prior authorization regarding — is it for a medication, a procedure, or something else?"
+      },
+      {
+        "role": "user",
+        "message": "Medication."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me create a front desk request for you. Is the callback number the one you're calling from, ending in 4176?"
+      },
+      {
+        "role": "user",
+        "message": "Yes, this is the pharmacy."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, so you're calling from a pharmacy regarding a prior authorization for a medication. Let me get that request created for you right away."
+      },
+      {
+        "role": "agent",
+        "message": "I've created the request and it's been assigned to our team. Since we're within clinic hours, let me go ahead and transfer you now so someone can assist you directly."
+      }
+    ]
+  },
+  {
+    "id": 11773,
+    "call_record_id": 11780,
+    "call_started_time": "2026-06-10T19:03:02.272155Z",
+    "call_ended_time": "2026-06-10T19:03:52.272155Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Lenox Medical Clinic. If this is a medical emergency, please hang up and call nine one one. How can I help you today? I can also assist in Spanish,Hindi,Bengali,or Nepali"
+      },
+      {
+        "role": "user",
+        "message": "This is the pharmacy for prior authorization.Yeah."
+      },
+      {
+        "role": "agent",
+        "message": "I appreciate you reaching out! Prior authorization requests would need to be handled directly by our clinic staff. Let me create a message for them and get someone to follow up with you.\n\nCould I get your pharmacy name and a callback number?"
+      },
+      {
+        "role": "user",
+        "message": "Public 770-381-4176."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me create that front desk request for you now."
+      },
+      {
+        "role": "agent",
+        "message": "I've logged that request and assigned it to our staff. Since we're within clinic hours, let me go ahead and transfer you now."
+      }
+    ]
+  },
+  {
+    "id": 11774,
+    "call_record_id": 11781,
+    "call_started_time": "2026-06-10T19:04:48.945958Z",
+    "call_ended_time": "2026-06-10T19:06:44.945958Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Lenox Medical Clinic. If this is a medical emergency, please hang up and call nine one one. How can I help you today? I can also assist in Spanish,Hindi,Bengali,or Nepali"
+      },
+      {
+        "role": "user",
+        "message": "Hey, what day?"
+      },
+      {
+        "role": "agent",
+        "message": "..."
+      },
+      {
+        "role": "user",
+        "message": "Speak in front this."
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry, I didn't quite catch that. Could you say that again? ..."
+      },
+      {
+        "role": "user",
+        "message": "Front desk. Front desk."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, I can help with that. May I know what this is regarding?"
+      },
+      {
+        "role": "user",
+        "message": "For India."
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry, could you clarify a bit more? Are you looking..."
+      },
+      {
+        "role": "user",
+        "message": "Front desk, make appointment, appointment. Front desk."
+      },
+      {
+        "role": "agent",
+        "message": "Got it — you'd like to speak with the front desk. Before I ..."
+      },
+      {
+        "role": "user",
+        "message": "Yes. Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Got it! Before I transfer you, let me create a quick message for them in case the call disconnects. Could you share your first and last name?"
+      },
+      {
+        "role": "user",
+        "message": "Mercedes Cobb."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Mercedes. And what's this regarding — is it about scheduling an..."
+      },
+      {
+        "role": "user",
+        "message": "Appointment, yes."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect. And could I get your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "August, August the 16th, 1991."
+      },
+      {
+        "role": "agent",
+        "message": "Got it — August sixteenth, nineteen ninety-one. Let me look up your record real quick."
+      },
+      {
+        "role": "agent",
+        "message": "I found your record, Mercedes. Let me go ahead and create that message for the front desk and get you transferred."
+      },
+      {
+        "role": "agent",
+        "message": "All set — I've got that message created. Let me transfer you now."
+      },
+      {
+        "role": "user",
+        "message": "August the 6th, please. Okay. How are you?"
+      }
+    ]
+  },
+  {
+    "id": 11775,
+    "call_record_id": 11782,
+    "call_started_time": "2026-06-10T19:05:43.434000Z",
+    "call_ended_time": "2026-06-10T19:07:03.434000Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Lenox Medical Clinic. If this is a medical emergency, please hang up and call nine one one. How can I help you today? I can also assist in Spanish,Hindi,Bengali,or Nepali"
+      },
+      {
+        "role": "user",
+        "message": "Pharmacy calling for a pre-authorization."
+      },
+      {
+        "role": "agent",
+        "message": "I'm not able to assist with pre-authorizations through this line. For that, you'd want to contact the clinic directly — you can reach them at our fax number, seven seven zero, two two zero, two eight three nine, or visit lenoxmedicalclinic.com. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "Speak to the front desk."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, let me create a message for them first in case the call disconnects during the transfer. Could you tell me what this is regarding so I can include that in the note?"
+      },
+      {
+        "role": "user",
+        "message": "Prior authorization."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. And could I get your name and a callback number for the note?"
+      },
+      {
+        "role": "user",
+        "message": "Stephanie, Public Pharmacy, 770-381-4176."
+      },
+      {
+        "role": "agent",
+        "message": "Let me get that request created for you now."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, the message is in. Let me go ahead and transfer you now."
+      }
+    ]
+  },
+  {
+    "id": 4712,
+    "call_record_id": 4719,
+    "call_started_time": "2026-05-02T12:04:12.331529Z",
+    "call_ended_time": "2026-05-02T12:07:43.331529Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Lenox Medical Clinic If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "An appointment for today."
+      },
+      {
+        "role": "agent",
+        "message": "I'd be happy to help you schedule an appointment for today. First, let me ask — are you a new patient or have you been seen at Lenox Medical Clinic before?"
+      },
+      {
+        "role": "user",
+        "message": "I'm before."
+      },
+      {
+        "role": "agent",
+        "message": "Great, so you're an existing patient. To pull up your record, I'll need a couple of details. What's your last name?"
+      },
+      {
+        "role": "user",
+        "message": "Medea."
+      },
+      {
+        "role": "agent",
+        "message": "Thanks. And what's your date of birth? Just give it to me however's easiest — month, day, and year."
+      },
+      {
+        "role": "user",
+        "message": "02/26/1975."
+      },
+      {
+        "role": "agent",
+        "message": "Got it — so February 26th, nineteen seventy-five. Let me look that up for you."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect, I found your record — Daniel Mejia. I see you're calling from the number on file. Now, it's Saturday morning at8AM, so same-day appointments are available if we can get you in within the next few hours. What's the reason for your visit today?"
+      },
+      {
+        "role": "user",
+        "message": "Uh, uh, in, uh, just for injection. It's only to the nose."
+      },
+      {
+        "role": "agent",
+        "message": "Got it — so you're looking for a nasal injection. Let me check what we have available for you today. Give me just a moment."
+      },
+      {
+        "role": "agent",
+        "message": "I see — we don't have same-day availability this morning, but I've got several options coming up. The earliest I can get you in is Monday, May 4th. We also have Tuesday through Friday if Monday doesn't work. Which day works best for you?"
+      },
+      {
+        "role": "user",
+        "message": "No, I need for today."
+      },
+      {
+        "role": "agent",
+        "message": "I understand you need it today. Unfortunately, we're closed for lunch from12:30 to 1:30, and our Saturday hours end at noon — so we're actually about to close in the next couple of hours. We don't have any open slots available this morning.\n\nFor a nasal injection, this sounds like it might need a provider..."
+      },
+      {
+        "role": "user",
+        "message": "I'm available Monday."
+      },
+      {
+        "role": "agent",
+        "message": "..."
+      },
+      {
+        "role": "user",
+        "message": "After 1:30."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect — Monday, May 4th after 1:30 PM works for you. Let me pull up the available times for that afternoon."
+      },
+      {
+        "role": "agent",
+        "message": "Great — I've got several afternoon slots available on Monday. How about 1:30 PM or 2:30 PM — which works better for you?"
+      },
+      {
+        "role": "user",
+        "message": "No, for today, today, after 1:30."
+      },
+      {
+        "role": "agent",
+        "message": "I hear you — you really need it today. Unfortunately, we close at noon on Saturdays, and it's already past 8 AM. We won't reopen until Monday morning. ..."
+      },
+      {
+        "role": "user",
+        "message": "Hey. Hey."
+      },
+      {
+        "role": "agent",
+        "message": "I'm here — sorry about that. I know you need this done today, but our clinic is only open until noon on Saturdays, and we're already past that window. We don't have evening or weekend hours.\n\nYour best option is Monday afternoon. Would 1:30 PM or 2:30 PM work for you on Monday, May 4th?"
+      },
+      {
+        "role": "user",
+        "message": "No, can I see today? I'm working Monday."
+      },
+      {
+        "role": "agent",
+        "message": "I understand — you're working Monday and need this taken care of today. Unfortunately, our clinic closes at noon on Saturdays and doesn't reopen until Monday morning. We're not open this afternoon or evening.\n\nSince you can't make Monday work, would Tuesday,..."
+      },
+      {
+        "role": "user",
+        "message": "Mm-hmm."
+      },
+      {
+        "role": "agent",
+        "message": "Would Tuesday, May 5th work for you instead? I can find you..."
+      }
+    ]
+  },
+  {
+    "id": 6940,
+    "call_record_id": 6947,
+    "call_started_time": "2026-05-22T18:03:58.448399Z",
+    "call_ended_time": "2026-05-22T18:04:35.448399Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Lenox Medical Clinic. If this is a medical emergency, please hang up and call nine one one. How can I help you today? I can also assist in Spanish,Hindi,Bengali,or Nepali"
+      },
+      {
+        "role": "user",
+        "message": "Speak to the office staff."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, I can help with that. May I know what this is regarding so I can create a message for them?"
+      },
+      {
+        "role": "user",
+        "message": "Prior authorization."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me get a few details to create that message. Can I get your first and last name?"
+      }
+    ]
+  },
+  {
+    "id": 6941,
+    "call_record_id": 6948,
+    "call_started_time": "2026-05-22T18:06:15.381782Z",
+    "call_ended_time": "2026-05-22T18:06:30.381782Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Make a payment?"
+      },
+      {
+        "role": "agent",
+        "message": "I'm not able to process payments directly, but I can pass a message along to our front desk team and they'll follow up with you. Would that work?..."
+      }
+    ]
+  },
+  {
+    "id": 6942,
+    "call_record_id": 6949,
+    "call_started_time": "2026-05-22T18:06:41.647147Z",
+    "call_ended_time": "2026-05-22T18:06:41.647147Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      }
+    ]
+  },
+  {
+    "id": 6943,
+    "call_record_id": 6950,
+    "call_started_time": "2026-05-22T18:08:14.974653Z",
+    "call_ended_time": "2026-05-22T18:08:33.974653Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello, thank you for calling Alpha OBGYN. This call may be recorded for quality and training purposes. If this is a medical emergency, please hang up now and dial nine-one-one. Otherwise, how can I help you today?"
+      },
+      {
+        "role": "user",
+        "message": "Hi."
+      }
+    ]
+  },
+  {
+    "id": 6944,
+    "call_record_id": 6951,
+    "call_started_time": "2026-05-22T18:10:12.150756Z",
+    "call_ended_time": "2026-05-22T18:11:06.150756Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Lenox Medical Clinic. If this is a medical emergency, please hang up and call nine one one. How can I help you today? I can also assist in Spanish,Hindi,Bengali,or Nepali"
+      },
+      {
+        "role": "user",
+        "message": "Yeah, I, I want to talk, uh,the, uh, customer service, like, front desk."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, I can help with that. May I know what this is regarding?"
+      },
+      {
+        "role": "user",
+        "message": "Regarding, uh, regarding, uh, somebody called me just, just, uh, few seconds, uh, before somebody called me. Uh, so I'm calling back to talk with them."
+      },
+      {
+        "role": "agent",
+        "message": "Got it — sounds like you're returning a call from our clinic. Let me transfer you right now..."
+      }
+    ]
+  },
+  {
+    "id": 6945,
+    "call_record_id": 6952,
+    "call_started_time": "2026-05-22T18:11:47.012778Z",
+    "call_ended_time": "2026-05-22T18:14:08.012778Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Speak to a representative."
+      },
+      {
+        "role": "agent",
+        "message": "Sure — may I ask what this is regarding?"
+      },
+      {
+        "role": "user",
+        "message": "My appointment today."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me pull up your record first. Can I get your last name?"
+      },
+      {
+        "role": "user",
+        "message": "Carol Moore."
+      },
+      {
+        "role": "agent",
+        "message": "Just to confirm — your last name starts with M as in Mike, is that right?"
+      },
+      {
+        "role": "user",
+        "message": "No."
+      },
+      {
+        "role": "agent",
+        "message": "No worries — can you help me with the correct first letter of your last name?"
+      },
+      {
+        "role": "user",
+        "message": "E"
+      },
+      {
+        "role": "agent",
+        "message": "Just to confirm — your last name starts with E as in Echo, is that right?"
+      },
+      {
+        "role": "user",
+        "message": "No."
+      },
+      {
+        "role": "agent",
+        "message": "Got it — can you spell out your last name for me?"
+      },
+      {
+        "role": "user",
+        "message": "P-A-R-R-A M-O-R-E"
+      },
+      {
+        "role": "agent",
+        "message": "Just to confirm — your last name is Parramore, and it starts with P as in Papa — is that right?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "And what's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "6-14-75"
+      },
+      {
+        "role": "agent",
+        "message": "So that's June 14th, nineteen seventy-five — is that correct?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "And is the number you're calling from the same one we have on file?"
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Let me look that up for you now."
+      },
+      {
+        "role": "agent",
+        "message": "I found the record. Front desk staff isn't available right now — I can leave a message for the assigned nurse and they'll follow up with you. Would that work?"
+      },
+      {
+        "role": "user",
+        "message": "No"
+      },
+      {
+        "role": "agent",
+        "message": "I understand. Is there anything specific about your appointment today that I might be able to help you with directly?"
+      },
+      {
+        "role": "user",
+        "message": "No, need to speak with someone."
+      },
+      {
+        "role": "agent",
+        "message": "I completely understand. Unfortunately, front desk staff isn't available to take calls right now, but I can leave a message and they'll follow up with you as soon as possible. Would you..."
+      }
+    ]
+  },
+  {
+    "id": 6946,
+    "call_record_id": 6953,
+    "call_started_time": "2026-05-22T18:12:07.093978Z",
+    "call_ended_time": "2026-05-22T18:13:23.093978Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello, thank you for calling Alpha OBGYN. This call may be recorded for quality and training purposes. If this is a medical emergency, please hang up now and dial nine-one-one. Otherwise, how can I help you today?"
+      },
+      {
+        "role": "user",
+        "message": "Front office."
+      },
+      {
+        "role": "agent",
+        "message": "Of course — can I ask what this is regarding? I may be able to help you directly and save you some time."
+      },
+      {
+        "role": "user",
+        "message": "We missed a call, so returning the call."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. Let me make sure someone from our team follows up with you. Can I get your first and last name?"
+      },
+      {
+        "role": "user",
+        "message": "Hina Motwane."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Hina. And can I get your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "02/02/78."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you. And the best callback number — is the one you're calling from okay, or would you prefer a different one?"
+      },
+      {
+        "role": "user",
+        "message": "Same."
+      },
+      {
+        "role": "agent",
+        "message": "[Patient] Perfect, let me get that noted for our team."
+      },
+      {
+        "role": "agent",
+        "message": "I've let our team know, and someone will get back to you. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "That's all. Thank you."
+      },
+      {
+        "role": "agent",
+        "message": "[happy] Thank you for calling, Hina. Have a great day..."
+      }
+    ]
+  },
+  {
+    "id": 6947,
+    "call_record_id": 6954,
+    "call_started_time": "2026-05-22T18:14:21.230326Z",
+    "call_ended_time": "2026-05-22T18:16:18.230326Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Thank you for calling Lenox Medical Clinic. If this is a medical emergency, please hang up and call nine one one. How can I help you today? I can also assist in Spanish,Hindi,Bengali,or Nepali"
+      },
+      {
+        "role": "user",
+        "message": "I wanna speak to a live agent."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, I can help with that. May I know what this is regarding so I can pass along a message in case the call gets disconnected?"
+      },
+      {
+        "role": "user",
+        "message": "I need to make an appointment. I've been calling for a week and a half now. They called me back. Nobody l- they didn't leave a message. I need to get my prescription refilled and I haven't been able to do that. So somebody needs to call me back today. I'm out. I've been out and I need to get my prescription filled."
+      },
+      {
+        "role": "agent",
+        "message": "Got..."
+      },
+      {
+        "role": "user",
+        "message": "And the prescription, the prescription is Tirzepatide. Tirzepatide."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, I understand — this is urgent. Let me create a message for the front desk before I transfer you, just in case the call gets disconnected. Can I get your first and last name?"
+      },
+      {
+        "role": "user",
+        "message": "Stacy Davidson. D-A-V-I-D-S-O-N. Birthdate is 12/14/1969."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Stacy. And are you calling from the number on file with the clinic, ending in..."
+      },
+      {
+        "role": "user",
+        "message": "Mm-hmm. I want you to feel- Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Perfect. Let me pull up your record real qu..."
+      }
+    ]
+  },
+  {
+    "id": 6948,
+    "call_record_id": 6955,
+    "call_started_time": "2026-05-22T18:14:55.602118Z",
+    "call_ended_time": "2026-05-22T18:14:55.602118Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello, thank you for calling Alpha OBGYN. This call may be recorded for quality and..."
+      }
+    ]
+  },
+  {
+    "id": 6949,
+    "call_record_id": 6956,
+    "call_started_time": "2026-05-22T18:15:16.697719Z",
+    "call_ended_time": "2026-05-22T18:15:38.697719Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Hey, I'm trying to get into the patient portal because I have an appointment in like one minute and it's not allowing me to get in."
+      },
+      {
+        "role": "agent",
+        "message": "I totally understand that's frustrating, especially right before an appointment! Unfortunately, patient portal technical support is outside what I can help with directly. \n\nWould it be okay if I leave a message for our front desk team to follow up with you about the portal access issue? They'd be the right people to sort that out."
+      }
+    ]
+  },
+  {
+    "id": 6950,
+    "call_record_id": 6957,
+    "call_started_time": "2026-05-22T18:16:15.880702Z",
+    "call_ended_time": "2026-05-22T18:17:40.880702Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Speak to a representative."
+      },
+      {
+        "role": "agent",
+        "message": "Front desk staff isn't available right now — I can leave a message for the assigned nurse and they'll follow up with you. Would that work?"
+      },
+      {
+        "role": "user",
+        "message": "No, thank you."
+      },
+      {
+        "role": "agent",
+        "message": "No problem at all!..."
+      },
+      {
+        "role": "user",
+        "message": "When will they be available?"
+      },
+      {
+        "role": "agent",
+        "message": "I'm sorry, I don't have information on their exact availability. Your best bet would be to call back during regular business hours, or I can leave that message and they'll get back to you as soon as they can. Would you like me to go ahead and do that?"
+      },
+      {
+        "role": "user",
+        "message": "No. What's regular business hours?"
+      },
+      {
+        "role": "agent",
+        "message": "Human escalation is available between 6:00 AM and 10:00 PM Eastern time. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "What time is the office open?"
+      },
+      {
+        "role": "agent",
+        "message": "The main clinic in Cumming is open Monday through Friday, 8:00 AM to 6:30 PM, and Saturday 9:00 AM to 4:00 PM. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "Good, thank you."
+      },
+      {
+        "role": "agent",
+        "message": "Of course! Have a great day!"
+      }
+    ]
+  },
+  {
+    "id": 6951,
+    "call_record_id": 6958,
+    "call_started_time": "2026-05-22T18:19:12.465768Z",
+    "call_ended_time": "2026-05-22T18:20:17.465768Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "I need a medical referral for a diagnostic mammogram."
+      },
+      {
+        "role": "agent",
+        "message": "I understand you're looking for a referral for a diagnostic mammogram. That's something our care team would need to handle directly — I can leave a message for them to follow up with you. \n\nCould I get your first and last name?"
+      },
+      {
+        "role": "user",
+        "message": "Melissa Myers."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, Melissa. And what's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "12-29-1965."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you. Let me look up your record real quick."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, Melissa — I've found your record. I'll send a message to our care team about your request for a referral for a diagnostic mammogram, and they'll follow up with you."
+      },
+      {
+        "role": "agent",
+        "message": "A message has been sent to the assigned nurse — they'll follow up with you soon. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "No. No, I'm good, thank you."
+      }
+    ]
+  },
+  {
+    "id": 6952,
+    "call_record_id": 6959,
+    "call_started_time": "2026-05-22T18:21:13.515584Z",
+    "call_ended_time": "2026-05-22T18:24:28.515584Z",
+    "call_transcript": [
+      {
+        "role": "agent",
+        "message": "Hello Thank you for calling Windermere Medical Group If this is a medical emergency please hang up now and dial nine-one-one Otherwise How can i help you?"
+      },
+      {
+        "role": "user",
+        "message": "Yeah, hi. I had an appointment on Wednesday with Dr. Gautapati"
+      },
+      {
+        "role": "agent",
+        "message": "I can help you with that! Just to clarify — are you looking to reschedule, cancel, or is there something else about that appointment I can help with?"
+      },
+      {
+        "role": "user",
+        "message": ". Hello? No, no, no. Actually, she said she'll be sending some prescription to my pharmacy, but I did not receive any prescription yet."
+      },
+      {
+        "role": "agent",
+        "message": "Got it — I can pass that along to the care team for you. Let me get your information first so I can pull up your record. What's your last name?"
+      },
+      {
+        "role": "user",
+        "message": "The word is D-U-V-U-R-A."
+      },
+      {
+        "role": "agent",
+        "message": "And just to confirm — your last name starts with D as in Delta, is that right?"
+      },
+      {
+        "role": "user",
+        "message": "Yes, yes, yes."
+      },
+      {
+        "role": "agent",
+        "message": "Got it. And what's your date of birth?"
+      },
+      {
+        "role": "user",
+        "message": "August 23, 1983."
+      },
+      {
+        "role": "agent",
+        "message": "Thanks! Is the phone number you're calling from the same one you have on file?"
+      },
+      {
+        "role": "user",
+        "message": "Yes, ma'am."
+      },
+      {
+        "role": "agent",
+        "message": "Let me look that up for you now."
+      },
+      {
+        "role": "agent",
+        "message": "Hmm, I wasn't able to find a record with that information. Could you double-check the spelling of your last name? You mentioned D-U-V-U-R-A — does your last name start with D as in Delta, or could it be a different first letter?"
+      },
+      {
+        "role": "user",
+        "message": "No, no, D U V U R I for ink"
+      },
+      {
+        "role": "agent",
+        "message": "Got it, so it's..."
+      },
+      {
+        "role": "user",
+        "message": ". Last word is I."
+      },
+      {
+        "role": "agent",
+        "message": "So the spelling is D-U-V-U-R-I — and it still starts with..."
+      },
+      {
+        "role": "user",
+        "message": "Yes."
+      },
+      {
+        "role": "agent",
+        "message": "Let me search again with that corrected spelling."
+      },
+      {
+        "role": "agent",
+        "message": "I'm still not finding a match. Could you give me a different piece of information — like an email address or a zip code you may have on file with us?"
+      },
+      {
+        "role": "user",
+        "message": "We've got 30041, our first name."
+      },
+      {
+        "role": "agent",
+        "message": "Sure, what's your first name?"
+      },
+      {
+        "role": "user",
+        "message": "S-R-U-T-H-I."
+      },
+      {
+        "role": "agent",
+        "message": "Thank you, Sruthi. Let me try the search again with that additional information."
+      },
+      {
+        "role": "agent",
+        "message": "Got it, Sruthi — I found your record. I'll pass a message to the care team about the prescription that was supposed to be sent to your pharmacy after your Wednesday appointment with Dr. Gautapati. They'll follow up with you shortly."
+      },
+      {
+        "role": "agent",
+        "message": "A message has been sent to the assigned nurse — they'll follow up with you soon about your prescription. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "message": "No, that's it. Thank you."
+      },
+      {
+        "role": "agent",
+        "message": "You're welcome, Sruthi! Take care and have a great day!"
+      }
+    ]
+  }
+]
